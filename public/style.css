@@ -1,0 +1,25 @@
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#07111e;color:#fff;font-family:Arial,sans-serif}canvas{display:block}#hud{position:fixed;z-index:2;top:14px;left:14px;right:14px;pointer-events:none}.brand{font-weight:1000;font-size:clamp(18px,3vw,28px);letter-spacing:2px;text-shadow:0 3px 12px #000}.brand span{color:#49e6d1}.stats{display:flex;gap:9px;flex-wrap:wrap;margin-top:9px}.stats span,#feed{background:#07111ecc;border:1px solid #ffffff2b;border-radius:9px;padding:8px 11px;font-size:12px;font-weight:bold}#feed{display:inline-block;margin-top:8px;color:#bafcf3}#help{position:fixed;z-index:2;bottom:15px;left:50%;transform:translateX(-50%);font-size:12px;color:#d6e5ee;background:#07111ebd;padding:8px 12px;border-radius:8px;white-space:nowrap}#overlay{position:fixed;inset:0;z-index:5;display:grid;place-items:center;background:linear-gradient(135deg,#06101ddd,#0b2946cc)}.panel{width:min(90vw,430px);padding:30px;border:1px solid #ffffff35;border-radius:20px;background:#0a1a2bea;box-shadow:0 20px 80px #0008;text-align:center}.panel h1{font-size:clamp(26px,6vw,42px);margin:0;color:#4debd8;letter-spacing:2px}.panel p{color:#d5e6ee;line-height:1.5}.panel button{border:0;border-radius:12px;padding:14px 25px;background:#4debd8;color:#06202a;font-weight:900;font-size:15px;cursor:pointer;margin:12px}.panel small{display:block;color:#9ab1c2}#joystick{display:none;position:fixed;z-index:3;bottom:60px;left:25px;width:120px;height:120px;border-radius:50%;background:#cdefff30;border:2px solid #ffffff55;touch-action:none}#stick{position:absolute;width:48px;height:48px;left:34px;top:34px;border-radius:50%;background:#55e8d8cc;border:2px solid white}@media(pointer:coarse){#joystick{display:block}#help{bottom:12px;left:auto;right:12px;transform:none;white-space:normal;max-width:150px;text-align:center}}
+#characterPick{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:16px 0 4px}
+#characterPick .pick{margin:0;padding:10px 14px;background:#17364a;color:#eafcff;border:1px solid #5a8797;font-size:12px}
+#characterPick .pick.selected{background:#4debd8;color:#06202a;border-color:#4debd8}
+
+#gameover{position:fixed;inset:0;z-index:5;display:grid;place-items:center;background:#06101dbb}
+#gameover[hidden]{display:none}
+
+#arms{position:fixed;z-index:3;right:14px;bottom:60px;display:grid;gap:6px;justify-items:end}
+#weapon{font-size:12px;font-weight:bold;background:#07111ecc;padding:7px 10px;border-radius:8px}
+#arms button{border:1px solid #5a8797;border-radius:10px;background:#17364a;color:#eafcff;padding:10px 14px;font-weight:900;cursor:pointer;touch-action:manipulation}
+#arms button.selected{background:#4debd8;color:#06202a}
+#fire{display:none;position:fixed;z-index:3;right:20px;bottom:190px;width:90px;height:90px;border-radius:50%;border:3px solid #fff;background:#e8433fdd;color:#fff;font-weight:900;touch-action:none;user-select:none}
+@media(pointer:coarse){#fire{display:block}#help{display:none}}
+#reloadbar{position:fixed;z-index:3;left:50%;bottom:56px;transform:translateX(-50%);width:180px;height:9px;background:#07111ecc;border-radius:6px;overflow:hidden}#reloadbar[hidden]{display:none}#reloadbar i{display:block;height:100%;width:0;background:#4debd8}
+
+.panel{max-height:94vh;overflow-y:auto;padding:20px}
+.page[hidden]{display:none}
+.panel nav button,#sound,#resetMission{margin:8px 3px;padding:8px 11px;font-size:12px;background:#17364a;color:#eafcff}
+.panel nav button.selected{background:#4debd8;color:#06202a}
+#missionList{list-style:none;padding:0;text-align:left;font-size:13px}
+#missionList li{display:flex;justify-content:space-between;gap:10px;padding:9px 11px;margin:6px 0;background:#ffffff12;border-radius:9px}
+#missionList li.done{color:#4debd8}
+#tracker{display:inline-block;margin-top:8px;padding:8px 11px;font-size:12px;font-weight:bold;background:#07111ecc;border-radius:9px;color:#ffe45c}
+#menuBtn{position:fixed;z-index:4;top:14px;right:14px;border:1px solid #ffffff55;border-radius:10px;background:#07111ecc;color:#fff;padding:9px 12px;font-weight:900;cursor:pointer}

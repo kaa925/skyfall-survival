@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>SKYFALL SURVIVAL</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#07111e">
+<link rel="apple-touch-icon" href="icon-192.png">
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}
+</script>
+</head>
+<body>
+<div id="hud">
+  <div class="brand">SKYFALL <span>SURVIVAL</span></div>
+  <div class="stats"><span id="status">Menghubungkan...</span><span id="hp">ENERGI 100</span><span id="players">PEMAIN 1</span><span id="score">SKOR 0</span></div>
+  <div id="tracker"></div><br><div id="feed">Bertahan di dalam lingkaran aman!</div>
+</div>
+<div id="help">WASD gerak · SPACE lompat · 1/2 senjata · Klik/F tembak · R isi ulang · Klik kanan/Q/E kamera</div>
+<div id="arms"><div id="weapon"></div><button data-weapon="awm">1 · AWM</button><button data-weapon="sg">2 · SG</button><button id="reload">R · ISI ULANG</button></div>
+<div id="reloadbar" hidden><i></i></div>
+<button id="fire">TEMBAK</button>
+<div id="joystick"><div id="stick"></div></div>
+<button id="menuBtn">☰ MENU</button>
+<div id="overlay"><div class="panel"><h1>SKYFALL SURVIVAL</h1>
+<nav><button data-tab="main">BERMAIN</button><button data-tab="mission">MISI</button><button data-tab="guide">CARA MAIN</button></nav>
+<div class="page" id="page-main"><p>Pilih karakter dan bertahan di dalam zona aman!</p>
+<div id="characterPick">
+  <button class="pick selected" data-char="scout">SCOUT</button>
+  <button class="pick" data-char="ranger">RANGER</button>
+  <button class="pick" data-char="tech">TECH</button>
+</div>
+<button id="play">MASUK ARENA</button></div>
+<div class="page" id="page-mission"><ul id="missionList"></ul><button id="resetMission">ULANGI MISI</button></div>
+<div class="page" id="page-guide"><p>PC: WASD gerak, SPACE lompat, klik/F tembak, R isi ulang, 1/2 ganti senjata, ESC menu.<br>Kamera: tahan klik kanan lalu geser (atau Q/E), scroll untuk zoom, V untuk reset.<br>HP: joystick untuk gerak, tombol di kanan untuk menembak.<br>Geser layar untuk memutar kamera, cubit untuk zoom.<br>Tetap di dalam zona dan ambil kristal kuning.</p></div>
+<button id="sound">SUARA: NYALA</button></div></div>
+<div id="gameover" hidden><div class="panel"><h1>TERSINGKIR</h1><p id="final"></p><button id="again">MAIN LAGI</button></div></div>
+<script type="module" src="game.js"></script>
+</body>
+</html>
